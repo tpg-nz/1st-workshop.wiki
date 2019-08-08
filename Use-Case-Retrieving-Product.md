@@ -72,5 +72,7 @@ Follow the steps below to have your laptop configured:
 `	cd mycompany-api`
 	`idea64.exe pom.xml`
 Wait for IntelliJ to start (it takes a little while)
-	
+
+You should see that in your IDE after loading the dependencies:
+![Figure 01](https://github.com/tpg-nz/1st-workshop/blob/master/image01.png)
 
