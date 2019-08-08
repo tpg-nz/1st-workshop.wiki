@@ -80,4 +80,11 @@ You should see that in your IDE after loading the dependencies:
     go New->Module, you will open the following window:
 ![Figure 02](https://github.com/tpg-nz/1st-workshop/blob/master/image02.png)
 
+15. On IntelliJ, rename the package "co.nz.company-api" to "co.nz.companyapi", because you cannot have dash in package
+names. You can do that selecting the package name and pressing ALT+SHIFT+R.
 
+16. Open up the Function.java and then select the class name on line 10 (mouse double click), then press ALT+SHIFT+R, rename to "ProductFunction".
+
+17. Rename the function name in annotation on line 18, from "HttpTrigger-Java" to "Products" which will reflect the Resource name in the Restful API.
+
+18.  
