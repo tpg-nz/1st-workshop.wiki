@@ -71,6 +71,6 @@ Follow the steps below to have your laptop configured:
 13. Get into the app directory and start the IDE:
 `	cd mycompany-api`
 	`idea64.exe pom.xml`
-	Wait for IntelliJ to start (it takes a little while)
+Wait for IntelliJ to start (it takes a little while)
 	
 
