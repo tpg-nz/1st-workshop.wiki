@@ -60,14 +60,14 @@ Follow the steps below to have your laptop configured:
 	
 	12.1. When executing the maven archetype insert the following values:
 	
-`	Define value for property 'groupId' (should match expression '[A-Za-z0-9_\-\.]+'): co.nz.mycompany-api`
-	`Define value for property 'artifactId' (should match expression '[A-Za-z0-9_\-\.]+'): mycompany-api`
-	`Define value for property 'version' 1.0-SNAPSHOT : <ENTER>`
-	`Define value for property 'package': co.nz.mycompany-api`
-	`Define value for property 'appName' mycompany-api-20170927220323382:`
-	`Define value for property 'appRegion' westus: :`
-	`Define value for property 'resourceGroup' java-functions-group: :`
-	`Confirm properties configuration: Y`
+	* Define value for property 'groupId' (should match expression '[A-Za-z0-9_\-\.]+'): co.nz.mycompany-api
+* 	Define value for property 'artifactId' (should match expression '[A-Za-z0-9_\-\.]+'): mycompany-api
+* 	Define value for property 'version' 1.0-SNAPSHOT : <ENTER>
+* 	Define value for property 'package': co.nz.mycompany-api
+* 	Define value for property 'appName' mycompany-api-20170927220323382:
+* 	Define value for property 'appRegion' westus: :
+* 	Define value for property 'resourceGroup' java-functions-group: :
+* 	Confirm properties configuration: Y
 	
 13. Get into the app directory and start the IDE:
 `	cd mycompany-api`
