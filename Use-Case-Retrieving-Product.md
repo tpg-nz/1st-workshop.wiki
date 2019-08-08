@@ -59,7 +59,6 @@ Follow the steps below to have your laptop configured:
 	`-DarchetypeArtifactId=azure-functions-archetype`
 	
 	12.1. When executing the maven archetype insert the following values:
-	
 *       Define value for property 'groupId' (should match expression '[A-Za-z0-9_\-\.]+'): co.nz.mycompany-api
 * 	Define value for property 'artifactId' (should match expression '[A-Za-z0-9_\-\.]+'): mycompany-api
 * 	Define value for property 'version' 1.0-SNAPSHOT : <ENTER>
