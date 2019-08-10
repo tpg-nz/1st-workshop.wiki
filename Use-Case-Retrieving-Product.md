@@ -89,11 +89,13 @@ names. You can do that selecting the package name and pressing ALT+SHIFT+R.
 
 17. Create a new package called "co.nz.company.model" where you will insert the business model class for Product.
 
-18. Open up the Function.java and then select the class name on line 10 (mouse double click), then press ALT+SHIFT+R, rename to "ProductFunction".
+18. Inside the package you have created "co.nz.company.model", create a class file named Product.java, then copy the content from https://github.com/tpg-nz/1st-workshop/blob/master/Product.java.
 
-19. Rename the function name in annotation on line 18, from "HttpTrigger-Java" to "Products" which will reflect the Resource name in the Restful API.
+19. Open up the Function.java and then select the class name on line 10 (mouse double click), then press ALT+SHIFT+R, rename to "ProductFunction", then copy the content from https://github.com/tpg-nz/1st-workshop/blob/master/ProductFunction.java
 
-20. Enable the extensions bundles (a set of predefined extension packages), to do so open the _host.json_ file and update its contents to match the following code:
+20. Rename the function name in annotation on line 18, from "HttpTrigger-Java" to "Products" which will reflect the Resource name in the Restful API.
+
+21. Enable the extensions bundles (a set of predefined extension packages), to do so open the _host.json_ file and update its contents to match the following code:
 
 `{`
     `"version": "2.0",`
@@ -103,7 +105,7 @@ names. You can do that selecting the package name and pressing ALT+SHIFT+R.
     `}`
 `}`
 
-21. Include the Jackson maven dependency in the end of <dependencies> section in the pom.xml file (about line 80):
+22. Include the Jackson maven dependency in the end of <dependencies> section in the pom.xml file (about line 80):
 
 `...`
 `<dependency>`
@@ -111,11 +113,16 @@ names. You can do that selecting the package name and pressing ALT+SHIFT+R.
     `<artifactId>jackson-core</artifactId>`
     `<version>2.10.0.pr1</version>`
 `</dependency>`
+`<dependency>`
+    `<groupId>com.fasterxml.jackson.core</groupId>`
+    `<artifactId>jackson-databind</artifactId>`
+    `<version>2.9.9.3</version>`
+`</dependency>`
 `...`
 
-21. Open the IntelliJ terminal (Windows cmd) and run the command:
+23. Open the IntelliJ terminal (Windows cmd) and run the command:
 
 `mvn -Dmaven.test.skip=true clean package `
 `mvn azure-functions:run`
 
-22. 
+24. 
