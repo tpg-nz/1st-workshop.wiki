@@ -69,6 +69,7 @@ Follow the steps below to have your laptop configured:
 * Confirm properties configuration: Y
 	
 13. Get into the app directory and start the IDE:
+
 `	cd mycompany-api`
 	`idea64.exe pom.xml`
 Wait for IntelliJ to start (it takes a little while)
@@ -83,14 +84,16 @@ You should see that in your IDE after loading the dependencies:
 15. Configure the keyboard map to Eclipse pressing CTRL+ALT+S, then set as the following image:
 ![Figure 03](https://github.com/tpg-nz/1st-workshop/blob/master/image03.png)
 
-16. On IntelliJ, rename the package "co.nz.company-api" to "co.nz.companyapi", because you cannot have dash in package
+16. On IntelliJ, rename the package "co.nz.company-api" to "co.nz.company.api", because you cannot have dash in package
 names. You can do that selecting the package name and pressing ALT+SHIFT+R.
 
-17. Open up the Function.java and then select the class name on line 10 (mouse double click), then press ALT+SHIFT+R, rename to "ProductFunction".
+17. Create a new package called "co.nz.company.model" where you will insert the business model class for Product.
 
-18. Rename the function name in annotation on line 18, from "HttpTrigger-Java" to "Products" which will reflect the Resource name in the Restful API.
+18. Open up the Function.java and then select the class name on line 10 (mouse double click), then press ALT+SHIFT+R, rename to "ProductFunction".
 
-19. Enable the extensions bundles (a set of predefined extension packages), to do so open the _host.json_ file and update its contents to match the following code:
+19. Rename the function name in annotation on line 18, from "HttpTrigger-Java" to "Products" which will reflect the Resource name in the Restful API.
+
+20. Enable the extensions bundles (a set of predefined extension packages), to do so open the _host.json_ file and update its contents to match the following code:
 
 `{`
     `"version": "2.0",`
@@ -100,10 +103,19 @@ names. You can do that selecting the package name and pressing ALT+SHIFT+R.
     `}`
 `}`
 
-20. Open the IntelliJ terminal and run the command:
+21. Include the Jackson maven dependency in the end of <dependencies> section in the pom.xml file (about line 80):
+
+`...`
+`<dependency>`
+    `<groupId>com.fasterxml.jackson.core</groupId>`
+    `<artifactId>jackson-core</artifactId>`
+    `<version>2.10.0.pr1</version>`
+`</dependency>`
+`...`
+
+21. Open the IntelliJ terminal (Windows cmd) and run the command:
 
 `mvn -Dmaven.test.skip=true clean package `
 `mvn azure-functions:run`
 
-21. Rename the packages 
-* select the code packages, then ALT+SHIFT+R 
+22. 
