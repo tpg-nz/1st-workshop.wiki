@@ -68,9 +68,9 @@ Follow the steps below to have your laptop configured:
 	
 13. Get into the app directory and start the IDE:
 
-* 13.1. SET PATH=%PATH%;C:\Program Files (x86)\JetBrains\IntelliJ IDEA Community Edition 2019.2\bin
-* 13.2. cd mycompany-api
-* 13.3. idea64.exe pom.xml
+* `SET PATH=%PATH%;C:\Program Files (x86)\JetBrains\IntelliJ IDEA Community Edition 2019.2\bin`
+* `cd mycompany-api`
+* `idea64.exe pom.xml`
 Wait for IntelliJ to start (it takes a little while)
 
 You should see that in your IDE after loading the dependencies:
