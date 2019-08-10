@@ -42,6 +42,7 @@ Follow the steps below to have your laptop configured:
 	`cd workshop`
 
 12. Create the applications with azure-functions maven archetype (run command as administrator or sudo):
+
 	Windows Power shell:
 `	mvn archetype:generate ``
     `"-DarchetypeGroupId=com.microsoft.azure" ``
