@@ -52,7 +52,6 @@ Follow the steps below to have your laptop configured:
 	`"-DarchetypeGroupId=com.microsoft.azure" ^`
 	`"-DarchetypeArtifactId=azure-functions-archetype"`	
 	
-
 	Mac/Linux using bash:
 `	mvn archetype:generate \`
     `-DarchetypeGroupId=com.microsoft.azure \`
@@ -80,14 +79,17 @@ You should see that in your IDE after loading the dependencies:
     go New->Module, you will open the following window:
 ![Figure 02](https://github.com/tpg-nz/1st-workshop/blob/master/image02.png)
 
-15. On IntelliJ, rename the package "co.nz.company-api" to "co.nz.companyapi", because you cannot have dash in package
+15. Configure the keyboard map to Eclipse pressing CTRL+ALT+S, then set as the following image:
+![Figure 03](https://github.com/tpg-nz/1st-workshop/blob/master/image03.png)
+
+16. On IntelliJ, rename the package "co.nz.company-api" to "co.nz.companyapi", because you cannot have dash in package
 names. You can do that selecting the package name and pressing ALT+SHIFT+R.
 
-16. Open up the Function.java and then select the class name on line 10 (mouse double click), then press ALT+SHIFT+R, rename to "ProductFunction".
+17. Open up the Function.java and then select the class name on line 10 (mouse double click), then press ALT+SHIFT+R, rename to "ProductFunction".
 
-17. Rename the function name in annotation on line 18, from "HttpTrigger-Java" to "Products" which will reflect the Resource name in the Restful API.
+18. Rename the function name in annotation on line 18, from "HttpTrigger-Java" to "Products" which will reflect the Resource name in the Restful API.
 
-18. Enable the extensions bundles (a set of predefined extension packages), to do so open the _host.json_ file and update its contents to match the following code:
+19. Enable the extensions bundles (a set of predefined extension packages), to do so open the _host.json_ file and update its contents to match the following code:
 `{`
     `"version": "2.0",`
     `"extensionBundle": {`
@@ -96,6 +98,9 @@ names. You can do that selecting the package name and pressing ALT+SHIFT+R.
     `}`
 `}`
 
-19. Open the IntelliJ terminal and run the command:
+20. Open the IntelliJ terminal and run the command:
 `mvn -Dmaven.test.skip=true clean package `
 `mvn azure-functions:run`
+
+21. Rename the packages 
+* select the code packages, then ALT+SHIFT+R 
