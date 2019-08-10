@@ -37,8 +37,9 @@ Follow the steps below to have your laptop configured:
 
 10. Open the command line
 
-11. Create the application API directory called mycompany-api:
-`	mkdir workshop`
+11. Create the application API directory called workshop:
+       `cd /`
+       `mkdir workshop`
 	`cd workshop`
 
 12. Create the applications with azure-functions maven archetype (run command as administrator or sudo):
