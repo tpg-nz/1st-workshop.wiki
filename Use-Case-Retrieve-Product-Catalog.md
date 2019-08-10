@@ -99,7 +99,6 @@ You should see that in your IDE after loading the dependencies:
 
 20. Include the Jackson maven dependency in the end of <dependencies> section in the pom.xml file (about line 80):
 
-`...`
 `<dependency>`
     `<groupId>com.fasterxml.jackson.core</groupId>`
     `<artifactId>jackson-core</artifactId>`
@@ -110,7 +109,8 @@ You should see that in your IDE after loading the dependencies:
     `<artifactId>jackson-databind</artifactId>`
     `<version>2.9.9.3</version>`
 `</dependency>`
-`...`
+
+After pasting that code in pom.xml, press CTRL+SHIFT+F to format and save the file.
 
 21. Open the IntelliJ terminal (Windows cmd) and run the command:
 
