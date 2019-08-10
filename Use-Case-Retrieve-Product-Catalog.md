@@ -115,6 +115,7 @@ After pasting that code in pom.xml, press CTRL+SHIFT+F to format and save the fi
 21. Open the IntelliJ terminal (Windows cmd) and run the command:
 
 `mvn -Dmaven.test.skip=true clean package `
+
 `mvn azure-functions:run`
 
 22. Run your web browser and insert the following URL http://localhost:7071/api/Products, you should see: 
