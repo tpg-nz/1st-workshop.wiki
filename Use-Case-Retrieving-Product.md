@@ -126,4 +126,4 @@ names. You can do that selecting the package name and pressing ALT+SHIFT+R.
 `mvn azure-functions:run`
 
 24. Run your web browser and insert the following URL http://localhost:7071/api/Products, you should see: 
-![Figure 04](https://github.com/tpg-nz/1st-workshop/blob/master/image02.png)
+![Figure 04](https://github.com/tpg-nz/1st-workshop/blob/master/image04.png)
