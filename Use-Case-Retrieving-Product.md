@@ -9,7 +9,7 @@ The company called MyCompany Ltd. needs to expose their products catalog to cust
 
 ## Construction
 Follow the steps below to have your laptop configured:
-1. Install choco using the following in your command line:
+1. Install choco using the following in your command line (run as administrator):
 `@"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"`
 
 2. Upgrade your choco with the following command in the command line:
@@ -52,12 +52,7 @@ Follow the steps below to have your laptop configured:
 `	mvn archetype:generate ^`
 	`"-DarchetypeGroupId=com.microsoft.azure" ^`
 	`"-DarchetypeArtifactId=azure-functions-archetype"`	
-	
-	Mac/Linux using bash:
-`	mvn archetype:generate \`
-    `-DarchetypeGroupId=com.microsoft.azure \`
-	`-DarchetypeArtifactId=azure-functions-archetype`
-	
+		
 	12.1. When executing the maven archetype insert the following values:
 * Define value for property 'groupId' (should match expression '[A-Za-z0-9_\-\.]+'): co.nz.mycompany-api
 * Define value for property 'artifactId' (should match expression '[A-Za-z0-9_\-\.]+'): mycompany-api
