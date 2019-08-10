@@ -81,7 +81,7 @@ You should see that in your IDE after loading the dependencies:
 
 15. Create a new package called "co.nz.company.model" where you will insert the business model class for Product.
 
-16. Create a new package called "co.nz.company.api", then move the Function.java into it.
+16. Create a new package called "co.nz.company.api", then move the Function.java into it (mouse click then drag and refactor).
 
 17. Inside the package you have created "co.nz.company.model", create a class file named Product.java, then copy the content from https://github.com/tpg-nz/1st-workshop/blob/master/Product.java.
 
