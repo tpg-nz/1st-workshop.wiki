@@ -91,6 +91,7 @@ names. You can do that selecting the package name and pressing ALT+SHIFT+R.
 18. Rename the function name in annotation on line 18, from "HttpTrigger-Java" to "Products" which will reflect the Resource name in the Restful API.
 
 19. Enable the extensions bundles (a set of predefined extension packages), to do so open the _host.json_ file and update its contents to match the following code:
+
 `{`
     `"version": "2.0",`
     `"extensionBundle": {`
@@ -100,6 +101,7 @@ names. You can do that selecting the package name and pressing ALT+SHIFT+R.
 `}`
 
 20. Open the IntelliJ terminal and run the command:
+
 `mvn -Dmaven.test.skip=true clean package `
 `mvn azure-functions:run`
 
