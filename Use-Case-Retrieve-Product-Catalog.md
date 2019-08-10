@@ -87,9 +87,7 @@ You should see that in your IDE after loading the dependencies:
 
 18. Open up the Function.java and then select the class name on line 10 (mouse double click), then press ALT+SHIFT+R, rename to "ProductFunction", then copy the content from https://github.com/tpg-nz/1st-workshop/blob/master/ProductFunction.java
 
-19. Rename the function name in annotation on line 18, from "HttpTrigger-Java" to "Products" which will reflect the Resource name in the Restful API.
-
-20. Enable the extensions bundles (a set of predefined extension packages), to do so open the _host.json_ file and update its contents to match the following code:
+19. Enable the extensions bundles (a set of predefined extension packages), to do so open the _host.json_ file and update its contents to match the following code:
 
 `{`
     `"version": "2.0",`
@@ -99,7 +97,7 @@ You should see that in your IDE after loading the dependencies:
     `}`
 `}`
 
-21. Include the Jackson maven dependency in the end of <dependencies> section in the pom.xml file (about line 80):
+20. Include the Jackson maven dependency in the end of <dependencies> section in the pom.xml file (about line 80):
 
 `...`
 `<dependency>`
@@ -114,10 +112,10 @@ You should see that in your IDE after loading the dependencies:
 `</dependency>`
 `...`
 
-22. Open the IntelliJ terminal (Windows cmd) and run the command:
+21. Open the IntelliJ terminal (Windows cmd) and run the command:
 
 `mvn -Dmaven.test.skip=true clean package `
 `mvn azure-functions:run`
 
-23. Run your web browser and insert the following URL http://localhost:7071/api/Products, you should see: 
+22. Run your web browser and insert the following URL http://localhost:7071/api/Products, you should see: 
 ![Figure 04](https://github.com/tpg-nz/1st-workshop/blob/master/image04.png)
