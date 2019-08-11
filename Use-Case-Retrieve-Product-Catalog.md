@@ -112,7 +112,7 @@ You should see that in your IDE after loading the dependencies:
 
 After pasting that code in pom.xml, press CTRL+SHIFT+F to format and save the file.
 
-21. Open the IntelliJ terminal (Windows cmd) and run the command:
+21. Open the IntelliJ terminal (Windows cmd) and run the commands:
 
 `mvn -Dmaven.test.skip=true clean package `
 
