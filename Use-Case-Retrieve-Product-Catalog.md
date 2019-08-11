@@ -134,7 +134,7 @@ To deploy the app into Azure Functions in the cloud follow the steps:
 * [INFO] Successfully deployed the artifact to https://mycompany-api-20190808192639863.azurewebsites.net
 * [INFO] Successfully deployed the function app at **https://mycompany-api-20190808192639863.azurewebsites.net**
 
-The bold URL above is your base URL to call your API.
+The bold URL above is your base URL to call the API.
 
 3. Calling the API remotely in your browser (also can use CURL for that): open the browser and set the following URL: 
 https://mycompany-api-20190808192639863.azurewebsites.net/api/Products
