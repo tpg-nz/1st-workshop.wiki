@@ -128,10 +128,11 @@ To deploy the app into Azure Functions in the cloud follow the steps:
 1. Execute: `az login`
 2. Run: `mvn azure-functions:deploy`
    
-   When finished you will see the output: 
-[INFO] Trying to deploy artifact to mycompany-api-20190808192639863...
-[INFO] Successfully deployed the artifact to https://mycompany-api-20190808192639863.azurewebsites.net
-[INFO] Successfully deployed the function app at **https://mycompany-api-20190808192639863.azurewebsites.net**
+   When finished you will see the output:
+ 
+* [INFO] Trying to deploy artifact to mycompany-api-20190808192639863...
+* [INFO] Successfully deployed the artifact to https://mycompany-api-20190808192639863.azurewebsites.net
+* [INFO] Successfully deployed the function app at **https://mycompany-api-20190808192639863.azurewebsites.net**
 
 The bold URL above is your base URL to call your API.
 
