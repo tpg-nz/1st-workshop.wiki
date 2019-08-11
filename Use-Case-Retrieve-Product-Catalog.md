@@ -120,3 +120,21 @@ After pasting that code in pom.xml, press CTRL+SHIFT+F to format and save the fi
 
 22. Run your web browser and insert the following URL http://localhost:7071/api/Products, you should see: 
 ![Figure 04](https://github.com/tpg-nz/1st-workshop/blob/master/image04.png)
+
+***
+
+## Deployment (only if you have an Azure account)
+To deploy the app into Azure Functions in the cloud follow the steps:
+1. Execute: `az login`
+2. Run: `mvn azure-functions:deploy`
+   
+   When finished you will see the output: 
+[INFO] Trying to deploy artifact to mycompany-api-20190808192639863...
+[INFO] Successfully deployed the artifact to https://mycompany-api-20190808192639863.azurewebsites.net
+[INFO] Successfully deployed the function app at **https://mycompany-api-20190808192639863.azurewebsites.net**
+
+The bold URL above is your base URL to call your API.
+
+3. Calling the API remotely in your browser (also can use CURL for that): open the browser and set the following URL: 
+https://mycompany-api-20190808192639863.azurewebsites.net/api/Products
+the result should look like the picture: ![Figure 05](https://github.com/tpg-nz/1st-workshop/blob/master/image05.png)
